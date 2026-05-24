@@ -1,0 +1,50 @@
+body{
+	background-color: #767F9E;
+	
+}
+.Header-area {
+	text-align: center;
+		
+   
+}
+.towsif{
+	width: 150px;
+    height: 180px;
+    border-radius: 10%;
+    object-fit: cover;
+    border: 5px dashed #fff;
+    margin-bottom: 25px;
+}
+
+.my-name{
+	color: black;
+	font-family: "Changa One", sans-serif;
+    font-size: 30px;
+    margin: auto;
+	text-align: center;
+}
+.designation{
+	font-size: 16px;
+    color: black;
+    margin: auto;
+	text-align: center;
+	
+}
+h2{
+	text-align: center;
+}
+hr{
+	border: none;
+    border-top: 3px outset black;
+    width: 600px;
+	margin-bottom: 25px
+ }
+ .list{
+	 
+ }
+/* .table{
+	 border:1;
+ }
+ .link{
+	 text-align: center;
+ }*/
